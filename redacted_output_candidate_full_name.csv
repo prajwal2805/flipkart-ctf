@@ -1,0 +1,501 @@
+record_id,data_json,is_pii
+1,"{""customer_id"": ""CUST001"", ""phone"": ""98XXXXXX10"", ""order_value"": 1299}",True
+2,[REDACTED_PII],True
+3,"{""first_name"": ""Priya"", ""product"": ""iPhone 14"", ""category"": ""Electronics""}",False
+4,[REDACTED_PII],True
+5,[REDACTED_PII],True
+6,[REDACTED_PII],True
+7,"{""city"": ""Delhi"", ""pin_code"": ""110001"", ""product_category"": ""Fashion""}",False
+8,[REDACTED_PII],True
+9,"{""last_name"": ""Sharma"", ""order_id"": ""ORD789456""}",False
+10,[REDACTED_PII],True
+11,"{""device_id"": ""DEV456789"", ""app_version"": ""2.1.4""}",False
+12,[REDACTED_PII],True
+13,"{""transaction_id"": ""TXN987654"", ""amount"": 2500, ""status"": ""completed""}",False
+14,"{""phone"": ""87XXXXXX09"", ""order_date"": ""2024-01-15""}",True
+15,"{""state"": ""Maharashtra"", ""product_name"": ""Laptop Bag""}",False
+16,[REDACTED_PII],True
+17,"{""first_name"": ""Anita"", ""last_name_initial"": ""K"", ""age"": 28}",False
+18,[REDACTED_PII],True
+19,[REDACTED_PII],True
+20,[REDACTED_PII],True
+21,"{""product_description"": ""Samsung Galaxy S23"", ""price"": 65000}",False
+22,[REDACTED_PII],True
+23,"{""pin_code"": ""400001"", ""delivery_date"": ""2024-02-10""}",False
+24,[REDACTED_PII],True
+25,"{""customer_segment"": ""Premium"", ""loyalty_points"": 1500}",False
+26,[REDACTED_PII],True
+27,"{""order_type"": ""Express"", ""shipping_method"": ""same_day""}",False
+28,"{""phone"": ""67XXXXXX45"", ""sms_consent"": true}",True
+29,"{""username"": ""techguru"", ""last_login"": ""2024-01-20""}",False
+30,[REDACTED_PII],True
+31,"{""category"": ""Books"", ""author"": ""Chetan Bhagat""}",False
+32,[REDACTED_PII],True
+33,"{""session_id"": ""SESS789123"", ""duration"": ""45 minutes""}",False
+34,[REDACTED_PII],True
+35,"{""region"": ""North India"", ""warehouse_code"": ""WH001""}",False
+36,[REDACTED_PII],True
+37,"{""subscription_type"": ""Premium"", ""renewal_date"": ""2024-06-15""}",False
+38,[REDACTED_PII],True
+39,"{""first_name"": ""Kavya"", ""gender"": ""Female"", ""age_group"": ""25-35""}",False
+40,[REDACTED_PII],True
+41,"{""brand"": ""Nike"", ""model"": ""Air Max"", ""size"": ""9""}",False
+42,[REDACTED_PII],True
+43,"{""currency"": ""INR"", ""exchange_rate"": 83.25}",False
+44,"{""phone"": ""89XXXXXX67"", ""notification_preference"": ""SMS""}",True
+45,"{""product_rating"": 4.5, ""review_count"": 150}",False
+46,[REDACTED_PII],True
+47,"{""zip_code"": ""560001"", ""delivery_zone"": ""Zone_A""}",False
+48,[REDACTED_PII],True
+49,"{""app_name"": ""Flipkart"", ""version"": ""8.21.0""}",False
+50,[REDACTED_PII],True
+51,"{""last_name"": ""Iyer"", ""profession"": ""Software Engineer""}",False
+52,[REDACTED_PII],True
+53,[REDACTED_PII],True
+54,"{""name"": ""Rahul Krishnan"", ""phone"": ""70XXXXXX89"", ""device_id"": ""ANDROID789""}",True
+55,"{""search_query"": ""bluetooth headphones"", ""filters"": ""price,brand""}",False
+56,[REDACTED_PII],True
+57,"{""state_code"": ""MH"", ""gst_number"": ""27ABCDE1234F1Z5""}",False
+58,[REDACTED_PII],True
+59,"{""feature_flag"": ""new_checkout"", ""enabled"": true}",False
+60,"{""phone"": ""93XXXXXX12"", ""otp_verification"": ""pending""}",True
+61,"{""discount_code"": ""SAVE20"", ""validity"": ""2024-03-31""}",False
+62,[REDACTED_PII],True
+63,"{""first_name"": ""Rohan"", ""wishlist_count"": 15}",False
+64,[REDACTED_PII],True
+65,"{""payment_gateway"": ""Razorpay"", ""transaction_fee"": 25}",False
+66,[REDACTED_PII],True
+67,"{""inventory_id"": ""INV789"", ""stock_level"": 50}",False
+68,[REDACTED_PII],True
+69,"{""city"": ""Hyderabad"", ""weather"": ""partly_cloudy""}",False
+70,"{""phone"": ""84XXXXXX23"", ""call_preference"": ""evening""}",True
+71,"{""coupon_code"": ""FIRST10"", ""usage_count"": 1}",False
+72,[REDACTED_PII],True
+73,"{""logistics_partner"": ""BlueDart"", ""tracking_id"": ""BD123456789""}",False
+74,[REDACTED_PII],True
+75,"{""age"": 32, ""income_bracket"": ""middle_class""}",False
+76,[REDACTED_PII],True
+77,"{""return_reason"": ""size_issue"", ""refund_amount"": 899}",False
+78,[REDACTED_PII],True
+79,"{""seller_id"": ""SELLER001"", ""rating"": 4.2}",False
+80,[REDACTED_PII],True
+81,"{""recommendation_type"": ""collaborative"", ""confidence"": 0.85}",False
+82,[REDACTED_PII],True
+83,"{""api_version"": ""v2.1"", ""response_time"": ""120ms""}",False
+84,"{""phone"": ""95XXXXXX23"", ""language_preference"": ""Hindi""}",True
+85,"{""last_name"": ""Reddy"", ""occupation"": ""Doctor""}",False
+86,[REDACTED_PII],True
+87,"{""affiliate_id"": ""AFF789"", ""commission_rate"": 5}",False
+88,[REDACTED_PII],True
+89,"{""utm_source"": ""google"", ""campaign"": ""winter_sale""}",False
+90,[REDACTED_PII],True
+91,"{""fraud_score"": 0.15, ""risk_level"": ""low""}",False
+92,[REDACTED_PII],True
+93,"{""search_filter"": ""electronics"", ""sort_by"": ""price_low_to_high""}",False
+94,"{""phone"": ""82XXXXXX90"", ""two_factor_auth"": true}",True
+95,"{""first_name"": ""Arun"", ""cart_value"": 2500}",False
+96,[REDACTED_PII],True
+97,"{""machine_learning_model"": ""recommendation_v3"", ""accuracy"": 0.92}",False
+98,[REDACTED_PII],True
+99,"{""city"": ""Bangalore"", ""traffic_condition"": ""moderate""}",False
+100,[REDACTED_PII],True
+101,[REDACTED_PII],True
+102,[REDACTED_PII],True
+103,"{""performance_metric"": ""page_load_time"", ""value"": ""2.1s""}",False
+104,[REDACTED_PII],True
+105,"{""last_name"": ""Gupta"", ""education"": ""MBA""}",False
+106,"{""phone"": ""79XXXXXX67"", ""marketing_consent"": false}",True
+107,"{""analytics_event"": ""product_view"", ""timestamp"": ""2024-01-20T14:22:33Z""}",False
+108,[REDACTED_PII],True
+109,"{""cache_hit_ratio"": 0.78, ""response_cached"": true}",False
+110,[REDACTED_PII],True
+111,"{""first_name"": ""Vivek"", ""subscription_status"": ""active""}",False
+112,[REDACTED_PII],True
+113,"{""a_b_test"": ""checkout_flow_v2"", ""variant"": ""B""}",False
+114,[REDACTED_PII],True
+115,"{""geo_location"": ""lat:12.9716,lng:77.5946"", ""accuracy"": ""10m""}",False
+116,[REDACTED_PII],True
+117,"{""database_query"": ""SELECT * FROM products"", ""execution_time"": ""45ms""}",False
+118,"{""phone"": ""98XXXXXX10"", ""device_brand"": ""Samsung""}",True
+119,"{""last_name"": ""Singh"", ""marital_status"": ""married""}",False
+120,[REDACTED_PII],True
+121,"{""content_type"": ""application/json"", ""encoding"": ""utf-8""}",False
+122,"{""passport"": ""Q8527419"", ""biometric_enrolled"": true}",False
+123,"{""city"": ""Coimbatore"", ""pincode"": ""641001""}",False
+124,[REDACTED_PII],True
+125,"{""recommendation_engine"": ""neural_cf"", ""training_date"": ""2024-01-01""}",False
+126,[REDACTED_PII],True
+127,"{""webhook_url"": ""https://api.example.com/webhook"", ""status"": ""active""}",False
+128,[REDACTED_PII],True
+129,"{""first_name"": ""Mohit"", ""preferred_language"": ""English""}",False
+130,"{""phone"": ""74XXXXXX12"", ""carrier"": ""Airtel""}",True
+131,"{""inventory_turnover"": 4.2, ""stock_out_rate"": 0.08}",False
+132,[REDACTED_PII],True
+133,"{""service_level"": ""premium"", ""response_time_sla"": ""< 1 hour""}",False
+134,[REDACTED_PII],True
+135,"{""last_name"": ""Nair"", ""hobby"": ""photography""}",False
+136,[REDACTED_PII],True
+137,"{""feature_toggle"": ""new_ui"", ""rollout_percentage"": 25}",False
+138,[REDACTED_PII],True
+139,"{""data_pipeline"": ""etl_v2"", ""processed_records"": 1000000}",False
+140,[REDACTED_PII],True
+141,"{""search_algorithm"": ""elasticsearch"", ""index_size"": ""2.5GB""}",False
+142,"{""phone"": ""91XXXXXX89"", ""roaming_status"": false}",True
+143,"{""city"": ""Kochi"", ""state"": ""Kerala""}",False
+144,[REDACTED_PII],True
+145,"{""microservice"": ""user_service"", ""health_status"": ""healthy""}",False
+146,[REDACTED_PII],True
+147,"{""first_name"": ""Deepak"", ""loyalty_tier"": ""gold""}",False
+148,[REDACTED_PII],True
+149,"{""cdn_cache"": ""cloudflare"", ""hit_ratio"": 0.89}",False
+150,[REDACTED_PII],True
+151,"{""log_level"": ""INFO"", ""message"": ""Transaction completed successfully""}",False
+152,[REDACTED_PII],True
+153,"{""machine_id"": ""ML789"", ""cpu_utilization"": 65}",False
+154,"{""phone"": ""85XXXXXX23"", ""do_not_disturb"": true}",True
+155,"{""last_name"": ""Mishra"", ""department"": ""Engineering""}",False
+156,[REDACTED_PII],True
+157,"{""kubernetes_pod"": ""api-server-v2"", ""replicas"": 3}",False
+158,[REDACTED_PII],True
+159,"{""city"": ""Indore"", ""region"": ""Central India""}",False
+160,[REDACTED_PII],True
+161,[REDACTED_PII],True
+162,[REDACTED_PII],True
+163,"{""ssl_certificate"": ""valid"", ""expiry"": ""2024-12-31""}",False
+164,[REDACTED_PII],True
+165,"{""first_name"": ""Neha"", ""age_verification"": ""completed""}",False
+166,"{""phone"": ""92XXXXXX90"", ""backup_number"": ""+91-87XXXXXX09""}",True
+167,"{""monitoring_alert"": ""high_memory_usage"", ""threshold_exceeded"": true}",False
+168,[REDACTED_PII],True
+169,"{""load_balancer"": ""nginx"", ""upstream_servers"": 4}",False
+170,[REDACTED_PII],True
+171,"{""last_name"": ""Patel"", ""blood_group"": ""O+""}",False
+172,[REDACTED_PII],True
+173,"{""api_rate_limit"": 1000, ""current_usage"": 245}",False
+174,[REDACTED_PII],True
+175,"{""database_connection"": ""mysql"", ""pool_size"": 20}",False
+176,[REDACTED_PII],True
+177,"{""city"": ""Nagpur"", ""timezone"": ""Asia/Kolkata""}",False
+178,"{""phone"": ""89XXXXXX67"", ""international_roaming"": false}",True
+179,"{""first_name"": ""Rakesh"", ""credit_score"": 750}",False
+180,[REDACTED_PII],True
+181,"{""message_queue"": ""rabbitmq"", ""queue_depth"": 150}",False
+182,[REDACTED_PII],True
+183,"{""last_name"": ""Yadav"", ""experience"": ""5 years""}",False
+184,[REDACTED_PII],True
+185,"{""security_scan"": ""passed"", ""vulnerabilities_found"": 0}",False
+186,[REDACTED_PII],True
+187,"{""container_registry"": ""docker_hub"", ""image_version"": ""v1.2.3""}",False
+188,[REDACTED_PII],True
+189,"{""city"": ""Chandigarh"", ""weather_forecast"": ""sunny""}",False
+190,"{""phone"": ""76XXXXXX34"", ""fiber_connection"": true}",True
+191,"{""first_name"": ""Manoj"", ""vehicle_type"": ""sedan""}",False
+192,[REDACTED_PII],True
+193,"{""elastic_search"": ""cluster_healthy"", ""nodes"": 5}",False
+194,[REDACTED_PII],True
+195,"{""last_name"": ""Jain"", ""dietary_preference"": ""vegetarian""}",False
+196,[REDACTED_PII],True
+197,"{""prometheus_metric"": ""http_requests_total"", ""value"": 50000}",False
+198,[REDACTED_PII],True
+199,"{""grafana_dashboard"": ""system_overview"", ""panels"": 12}",False
+200,[REDACTED_PII],True
+201,"{""city"": ""Bhopal"", ""air_quality"": ""moderate""}",False
+202,"{""phone"": ""90XXXXXX78"", ""plan_type"": ""postpaid""}",True
+203,"{""first_name"": ""Shalini"", ""favorite_color"": ""blue""}",False
+204,[REDACTED_PII],True
+205,"{""jenkins_build"": ""successful"", ""build_number"": 156}",False
+206,[REDACTED_PII],True
+207,"{""last_name"": ""Chopra"", ""shoe_size"": 9}",False
+208,[REDACTED_PII],True
+209,"{""terraform_state"": ""applied"", ""resources"": 23}",False
+210,[REDACTED_PII],True
+211,"{""ansible_playbook"": ""deploy_app"", ""tasks"": 15}",False
+212,[REDACTED_PII],True
+213,"{""city"": ""Vadodara"", ""population"": 1670000}",False
+214,"{""phone"": ""84XXXXXX12"", ""signal_strength"": ""-65dBm""}",True
+215,"{""first_name"": ""Gaurav"", ""t_shirt_size"": ""L""}",False
+216,[REDACTED_PII],True
+217,"{""docker_compose"": ""version_3"", ""services"": 8}",False
+218,[REDACTED_PII],True
+219,"{""last_name"": ""Bansal"", ""coffee_preference"": ""cappuccino""}",False
+220,[REDACTED_PII],True
+221,"{""nagios_check"": ""ok"", ""last_check"": ""2024-01-20T15:30:00Z""}",False
+222,[REDACTED_PII],True
+223,"{""zabbix_host"": ""web_server_01"", ""status"": ""monitored""}",False
+224,[REDACTED_PII],True
+225,"{""city"": ""Surat"", ""textile_hub"": true}",False
+226,"{""phone"": ""93XXXXXX12"", ""voicemail_enabled"": false}",True
+227,"{""first_name"": ""Pooja"", ""pet_name"": ""Bruno""}",False
+228,[REDACTED_PII],True
+229,"{""splunk_index"": ""main"", ""events_per_day"": 1000000}",False
+230,[REDACTED_PII],True
+231,"{""last_name"": ""Agrawal"", ""music_preference"": ""classical""}",False
+232,[REDACTED_PII],True
+233,"{""elk_stack"": ""7.10.2"", ""log_retention"": ""30_days""}",False
+234,[REDACTED_PII],True
+235,"{""redis_cache"": ""cluster_mode"", ""memory_usage"": ""2.1GB""}",False
+236,[REDACTED_PII],True
+237,"{""city"": ""Jodhpur"", ""heritage_site"": true}",False
+238,"{""phone"": ""86XXXXXX34"", ""emergency_contact"": true}",True
+239,"{""first_name"": ""Arpit"", ""gaming_preference"": ""FPS""}",False
+240,[REDACTED_PII],True
+241,"{""memcached"": ""1.6.9"", ""hit_ratio"": 0.84}",False
+242,[REDACTED_PII],True
+243,"{""last_name"": ""Kulkarni"", ""sports_preference"": ""cricket""}",False
+244,[REDACTED_PII],True
+245,"{""fluentd_buffer"": ""file"", ""buffer_size"": ""256MB""}",False
+246,[REDACTED_PII],True
+247,"{""haproxy_backend"": ""app_servers"", ""active_servers"": 6}",False
+248,[REDACTED_PII],True
+249,"{""city"": ""Agra"", ""monument"": ""Taj Mahal""}",False
+250,"{""phone"": ""77XXXXXX45"", ""data_plan"": ""unlimited""}",True
+251,"{""first_name"": ""Shruti"", ""zodiac_sign"": ""Leo""}",False
+252,[REDACTED_PII],True
+253,"{""cassandra_cluster"": ""3_nodes"", ""replication_factor"": 3}",False
+254,"{""passport"": ""Z3681470"", ""machine_readable"": true}",False
+255,"{""last_name"": ""Sinha"", ""reading_habit"": ""fiction""}",False
+256,[REDACTED_PII],True
+257,"{""neo4j_database"": ""graph_analytics"", ""node_count"": 50000}",False
+258,[REDACTED_PII],True
+259,"{""apache_kafka"": ""2.8.0"", ""topics"": 25}",False
+260,[REDACTED_PII],True
+261,"{""city"": ""Guwahati"", ""tea_capital"": true}",False
+262,"{""phone"": ""61XXXXXX89"", ""hotspot_enabled"": true}",True
+263,"{""first_name"": ""Tanvi"", ""dance_form"": ""bharatanatyam""}",False
+264,[REDACTED_PII],True
+265,"{""airflow_dag"": ""data_pipeline"", ""schedule_interval"": ""@daily""}",False
+266,[REDACTED_PII],True
+267,"{""last_name"": ""Pandey"", ""cooking_skill"": ""intermediate""}",False
+268,[REDACTED_PII],True
+269,"{""spark_cluster"": ""4_workers"", ""memory"": ""16GB""}",False
+270,[REDACTED_PII],True
+271,"{""hdfs_replication"": 3, ""block_size"": ""128MB""}",False
+272,[REDACTED_PII],True
+273,"{""city"": ""Dehradun"", ""hill_station"": true}",False
+274,"{""phone"": ""95XXXXXX23"", ""call_forwarding"": false}",True
+275,"{""first_name"": ""Yash"", ""favorite_cuisine"": ""Italian""}",False
+276,[REDACTED_PII],True
+277,"{""mongodb_replica"": ""primary"", ""oplog_size"": ""2GB""}",False
+278,[REDACTED_PII],True
+279,"{""last_name"": ""Gupta"", ""travel_frequency"": ""frequent""}",False
+280,[REDACTED_PII],True
+281,"{""postgresql_version"": ""13.4"", ""extensions"": ""postgis,pg_stat_statements""}",False
+282,[REDACTED_PII],True
+283,"{""consul_cluster"": ""3_agents"", ""leader_election"": true}",False
+284,[REDACTED_PII],True
+285,"{""city"": ""Shimla"", ""altitude"": ""2205m""}",False
+286,"{""phone"": ""82XXXXXX90"", ""wifi_calling"": true}",True
+287,"{""first_name"": ""Ishita"", ""language_skills"": ""Hindi,English,French""}",False
+288,[REDACTED_PII],True
+289,"{""vault_secrets"": ""encrypted"", ""policies"": 8}",False
+290,[REDACTED_PII],True
+291,"{""last_name"": ""Saxena"", ""workout_routine"": ""yoga""}",False
+292,[REDACTED_PII],True
+293,"{""kubernetes_ingress"": ""nginx"", ""ssl_termination"": true}",False
+294,[REDACTED_PII],True
+295,"{""etcd_cluster"": ""healthy"", ""raft_applied_index"": 1000000}",False
+296,[REDACTED_PII],True
+297,"{""city"": ""Manali"", ""skiing_season"": ""winter""}",False
+298,"{""phone"": ""97XXXXXX45"", ""conference_calling"": true}",True
+299,"{""first_name"": ""Naman"", ""programming_language"": ""Python""}",False
+300,[REDACTED_PII],True
+301,"{""istio_mesh"": ""enabled"", ""sidecar_injection"": true}",False
+302,[REDACTED_PII],True
+303,"{""last_name"": ""Tiwari"", ""meditation_practice"": ""mindfulness""}",False
+304,[REDACTED_PII],True
+305,"{""linkerd_proxy"": ""stable-2.11.1"", ""success_rate"": 99.9}",False
+306,[REDACTED_PII],True
+307,"{""opentelemetry"": ""enabled"", ""traces_per_second"": 1000}",False
+308,[REDACTED_PII],True
+309,"{""city"": ""Ooty"", ""tea_gardens"": true}",False
+310,"{""phone"": ""80XXXXXX78"", ""5g_enabled"": true}",True
+311,"{""first_name"": ""Sneha"", ""fitness_goal"": ""weight_loss""}",False
+312,[REDACTED_PII],True
+313,"{""jaeger_tracing"": ""distributed"", ""spans_collected"": 50000}",False
+314,[REDACTED_PII],True
+315,"{""last_name"": ""Mahajan"", ""hobby"": ""painting""}",False
+316,[REDACTED_PII],True
+317,"{""zipkin_spans"": ""sampled"", ""sampling_rate"": 0.1}",False
+318,[REDACTED_PII],True
+319,"{""flagger_canary"": ""progressive"", ""success_threshold"": 99}",False
+320,[REDACTED_PII],True
+321,"{""city"": ""Nainital"", ""lake_city"": true}",False
+322,"{""phone"": ""73XXXXXX01"", ""volte_enabled"": true}",True
+323,"{""first_name"": ""Rajat"", ""investment_portfolio"": ""balanced""}",False
+324,[REDACTED_PII],True
+325,"{""argo_cd"": ""v2.4.0"", ""applications"": 15}",False
+326,[REDACTED_PII],True
+327,"{""last_name"": ""Verma"", ""social_media"": ""LinkedIn""}",False
+328,"{""order_id"": ""ORD123456"", ""product_category"": ""Electronics"", ""status"": ""delivered""}",False
+329,"{""transaction_id"": ""TXN789012"", ""payment_method"": ""credit_card"", ""amount"": 15000}",False
+330,"{""product_sku"": ""SKU456789"", ""brand"": ""Samsung"", ""rating"": 4.5}",False
+331,"{""campaign_id"": ""CAM123"", ""click_rate"": 0.045, ""conversion"": 0.12}",False
+332,"{""session_id"": ""SESS456"", ""page_views"": 8, ""bounce_rate"": 0.25}",False
+333,"{""warehouse_code"": ""WH001"", ""inventory_level"": 150, ""reorder_point"": 50}",False
+334,"{""coupon_code"": ""SAVE20"", ""discount_percentage"": 20, ""usage_limit"": 1000}",False
+335,"{""api_key"": ""API789"", ""requests_per_minute"": 500, ""quota_exceeded"": false}",False
+336,"{""batch_id"": ""BATCH123"", ""processed_records"": 50000, ""error_count"": 12}",False
+337,"{""log_entry"": ""INFO"", ""timestamp"": ""2024-01-20T10:30:00Z"", ""module"": ""payment_service""}",False
+338,"{""metric_name"": ""response_time"", ""value"": 120, ""unit"": ""milliseconds""}",False
+339,"{""feature_flag"": ""new_checkout"", ""enabled"": true, ""rollout_percentage"": 50}",False
+340,"{""service_name"": ""user_service"", ""version"": ""v2.1.0"", ""health_status"": ""healthy""}",False
+341,"{""database_name"": ""primary"", ""connection_pool"": 20, ""active_connections"": 15}",False
+342,"{""queue_name"": ""order_processing"", ""message_count"": 245, ""consumers"": 3}",False
+343,"{""cache_key"": ""user_profile_123"", ""ttl"": 3600, ""hit_ratio"": 0.85}",False
+344,"{""deployment_id"": ""DEP456"", ""environment"": ""production"", ""rollback_available"": true}",False
+345,"{""alert_id"": ""ALT789"", ""severity"": ""warning"", ""acknowledged"": false}",False
+346,"{""backup_id"": ""BAK123"", ""size"": ""2.5GB"", ""verification"": ""passed""}",False
+347,"{""test_suite"": ""integration_tests"", ""passed"": 145, ""failed"": 3}",False
+348,"{""build_number"": ""BUILD789"", ""commit_hash"": ""abc123def"", ""deployment_time"": ""2024-01-20T14:25:00Z""}",False
+349,"{""region"": ""ap-south-1"", ""availability_zone"": ""ap-south-1a"", ""instance_type"": ""t3.medium""}",False
+350,"{""security_scan"": ""vulnerability_assessment"", ""high_risk"": 0, ""medium_risk"": 2}",False
+351,"{""load_balancer"": ""ALB"", ""target_groups"": 2, ""healthy_targets"": 6}",False
+352,"{""cdn_provider"": ""CloudFront"", ""cache_hit_ratio"": 0.92, ""origin_requests"": 1500}",False
+353,"{""ssl_certificate"": ""wildcard"", ""issuer"": ""Let's Encrypt"", ""expiry"": ""2024-12-31""}",False
+354,"{""monitoring_dashboard"": ""system_overview"", ""widgets"": 12, ""refresh_interval"": 30}",False
+355,"{""compliance_check"": ""gdpr"", ""status"": ""compliant"", ""last_audit"": ""2024-01-01""}",False
+356,"{""machine_learning_model"": ""recommendation_engine"", ""accuracy"": 0.89, ""training_data"": ""1M_samples""}",False
+357,"{""data_pipeline"": ""etl_daily"", ""source"": ""mongodb"", ""destination"": ""data_warehouse""}",False
+358,"{""kubernetes_pod"": ""api-deployment-abc123"", ""cpu_usage"": ""65%"", ""memory_usage"": ""512MB""}",False
+359,"{""docker_image"": ""app:v1.2.3"", ""size"": ""150MB"", ""layers"": 8}",False
+360,"{""git_branch"": ""feature/new-ui"", ""commits_ahead"": 5, ""merge_conflicts"": false}",False
+361,"{""network_interface"": ""eth0"", ""bytes_in"": 1048576, ""bytes_out"": 524288}",False
+362,"{""file_system"": ""/dev/sda1"", ""total_space"": ""100GB"", ""free_space"": ""25GB""}",False
+363,"{""process_id"": ""12345"", ""cpu_time"": ""2.5s"", ""memory_usage"": ""256MB""}",False
+364,"{""thread_pool"": ""worker_threads"", ""active_threads"": 8, ""queue_size"": 15}",False
+365,"{""garbage_collection"": ""G1GC"", ""pause_time"": ""10ms"", ""frequency"": ""every_30s""}",False
+366,"{""connection_string"": ""postgresql://localhost:5432/app_db"", ""max_connections"": 100, ""current_connections"": 45}",False
+367,"{""search_index"": ""products_v2"", ""document_count"": 1000000, ""size"": ""2.1GB""}",False
+368,"{""message_broker"": ""RabbitMQ"", ""exchange_type"": ""topic"", ""routing_key"": ""order.created""}",False
+369,"{""streaming_platform"": ""Apache Kafka"", ""partition_count"": 12, ""replication_factor"": 3}",False
+370,"{""container_orchestrator"": ""Kubernetes"", ""namespace"": ""production"", ""pod_count"": 25}",False
+371,"{""microservice_architecture"": ""event_driven"", ""service_count"": 15, ""communication"": ""async""}",False
+372,"{""api_gateway"": ""Kong"", ""rate_limiting"": ""1000_rpm"", ""authentication"": ""JWT""}",False
+373,"{""service_mesh"": ""Istio"", ""sidecar_proxy"": ""Envoy"", ""mTLS_enabled"": true}",False
+374,"{""observability_stack"": ""ELK"", ""log_retention"": ""30_days"", ""alert_rules"": 25}",False
+375,[REDACTED_PII],True
+376,[REDACTED_PII],True
+377,"{""phone"": ""98XXXXXX10"", ""carrier_name"": ""Airtel"", ""plan_type"": ""postpaid""}",True
+378,[REDACTED_PII],True
+379,[REDACTED_PII],True
+380,[REDACTED_PII],True
+381,[REDACTED_PII],True
+382,[REDACTED_PII],True
+383,"{""phone"": ""76XXXXXX98"", ""international_code"": ""+91"", ""verified"": true}",True
+384,[REDACTED_PII],True
+385,[REDACTED_PII],True
+386,[REDACTED_PII],True
+387,[REDACTED_PII],True
+388,[REDACTED_PII],True
+389,"{""phone"": ""67XXXXXX45"", ""sms_service"": ""enabled"", ""promotional_consent"": false}",True
+390,[REDACTED_PII],True
+391,[REDACTED_PII],True
+392,[REDACTED_PII],True
+393,[REDACTED_PII],True
+394,[REDACTED_PII],True
+395,"{""phone"": ""92XXXXXX01"", ""call_log_consent"": true, ""privacy_setting"": ""medium""}",True
+396,[REDACTED_PII],True
+397,[REDACTED_PII],True
+398,[REDACTED_PII],True
+399,[REDACTED_PII],True
+400,[REDACTED_PII],True
+401,"{""phone"": ""78XXXXXX56"", ""roaming_activated"": true, ""international_plan"": ""active""}",True
+402,[REDACTED_PII],True
+403,[REDACTED_PII],True
+404,[REDACTED_PII],True
+405,[REDACTED_PII],True
+406,[REDACTED_PII],True
+407,"{""phone"": ""95XXXXXX34"", ""caller_tune"": ""enabled"", ""ringback_tone"": ""bollywood_classic""}",True
+408,[REDACTED_PII],True
+409,[REDACTED_PII],True
+410,[REDACTED_PII],True
+411,[REDACTED_PII],True
+412,[REDACTED_PII],True
+413,"{""phone"": ""84XXXXXX12"", ""missed_call_alert"": true, ""call_waiting"": ""enabled""}",True
+414,[REDACTED_PII],True
+415,[REDACTED_PII],True
+416,[REDACTED_PII],True
+417,[REDACTED_PII],True
+418,[REDACTED_PII],True
+419,"{""phone"": ""96XXXXXX34"", ""network_type"": ""4G"", ""data_usage"": ""15GB_monthly""}",True
+420,[REDACTED_PII],True
+421,[REDACTED_PII],True
+422,[REDACTED_PII],True
+423,[REDACTED_PII],True
+424,[REDACTED_PII],True
+425,"{""phone"": ""67XXXXXX45"", ""backup_sim"": ""inactive"", ""primary_number"": true}",True
+426,[REDACTED_PII],True
+427,[REDACTED_PII],True
+428,[REDACTED_PII],True
+429,[REDACTED_PII],True
+430,[REDACTED_PII],True
+431,"{""phone"": ""78XXXXXX56"", ""video_calling"": true, ""screen_sharing"": ""enabled""}",True
+432,[REDACTED_PII],True
+433,[REDACTED_PII],True
+434,[REDACTED_PII],True
+435,[REDACTED_PII],True
+436,[REDACTED_PII],True
+437,"{""phone"": ""90XXXXXX78"", ""ai_assistant"": ""enabled"", ""voice_recognition"": true}",True
+438,[REDACTED_PII],True
+439,[REDACTED_PII],True
+440,[REDACTED_PII],True
+441,[REDACTED_PII],True
+442,[REDACTED_PII],True
+443,"{""phone"": ""82XXXXXX90"", ""conference_call"": ""premium"", ""participants_limit"": 50}",True
+444,[REDACTED_PII],True
+445,[REDACTED_PII],True
+446,[REDACTED_PII],True
+447,[REDACTED_PII],True
+448,[REDACTED_PII],True
+449,"{""phone"": ""93XXXXXX12"", ""music_streaming"": ""premium"", ""offline_downloads"": 500}",True
+450,[REDACTED_PII],True
+451,[REDACTED_PII],True
+452,[REDACTED_PII],True
+453,[REDACTED_PII],True
+454,[REDACTED_PII],True
+455,"{""phone"": ""75XXXXXX23"", ""fashion_alerts"": true, ""brand_notifications"": ""selective""}",True
+456,[REDACTED_PII],True
+457,[REDACTED_PII],True
+458,[REDACTED_PII],True
+459,[REDACTED_PII],True
+460,[REDACTED_PII],True
+461,"{""phone"": ""68XXXXXX56"", ""regional_content"": ""Telugu"", ""dubbing_preference"": ""original""}",True
+462,[REDACTED_PII],True
+463,[REDACTED_PII],True
+464,[REDACTED_PII],True
+465,[REDACTED_PII],True
+466,[REDACTED_PII],True
+467,"{""phone"": ""89XXXXXX67"", ""charity_work"": ""active"", ""foundation_calls"": ""priority""}",True
+468,[REDACTED_PII],True
+469,[REDACTED_PII],True
+470,[REDACTED_PII],True
+471,[REDACTED_PII],True
+472,[REDACTED_PII],True
+473,"{""phone"": ""83XXXXXX01"", ""political_updates"": ""subscribed"", ""rally_notifications"": true}",True
+474,[REDACTED_PII],True
+475,[REDACTED_PII],True
+476,[REDACTED_PII],True
+477,[REDACTED_PII],True
+478,[REDACTED_PII],True
+479,"{""phone"": ""76XXXXXX34"", ""pan_india"": ""stardom"", ""multilingual_alerts"": true}",True
+480,[REDACTED_PII],True
+481,[REDACTED_PII],True
+482,[REDACTED_PII],True
+483,[REDACTED_PII],True
+484,[REDACTED_PII],True
+485,"{""phone"": ""85XXXXXX23"", ""fitness_regime"": ""strict"", ""trainer_calls"": ""daily""}",True
+486,[REDACTED_PII],True
+487,[REDACTED_PII],True
+488,[REDACTED_PII],True
+489,[REDACTED_PII],True
+490,[REDACTED_PII],True
+491,"{""phone"": ""61XXXXXX89"", ""punjabi_connection"": ""cultural"", ""regional_films"": ""multilingual""}",True
+492,[REDACTED_PII],True
+493,[REDACTED_PII],True
+494,[REDACTED_PII],True
+495,[REDACTED_PII],True
+496,[REDACTED_PII],True
+497,"{""phone"": ""78XXXXXX56"", ""dance_choreography"": ""skilled"", ""performance_rights"": ""exclusive""}",True
+498,[REDACTED_PII],True
+499,[REDACTED_PII],True
+500,[REDACTED_PII],True
